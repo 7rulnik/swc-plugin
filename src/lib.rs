@@ -9,7 +9,10 @@ use swc_core::{
     plugin::{plugin_transform, proxies::TransformPluginProgramMetadata},
 };
 
-pub use crate::{config::Config, visitors::VisitorMeta};
+pub use crate::{
+    config::{Config, SidStrategy},
+    visitors::VisitorMeta,
+};
 use crate::{
     utils::path::filename_from_meta,
     visitors::{analyzer, force_scope, hmr, unit_identifier},

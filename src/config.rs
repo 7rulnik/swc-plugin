@@ -17,6 +17,9 @@ pub struct Config {
     pub debug_sids: bool,
 
     #[serde(default)]
+    pub sid_strategy: SidStrategy,
+
+    #[serde(default)]
     pub hmr: HotReplacement,
 
     #[serde(default)]
@@ -40,6 +43,14 @@ impl Config {
             })
         }
     }
+}
+
+#[derive(Debug, Clone, Copy, Default, Deserialize, PartialEq, Eq)]
+#[serde(rename_all = "camelCase")]
+pub enum SidStrategy {
+    #[default]
+    Legacy,
+    SourceLocation,
 }
 
 #[derive(Debug, Clone, Deserialize)]

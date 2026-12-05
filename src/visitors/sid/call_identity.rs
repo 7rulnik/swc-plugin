@@ -30,17 +30,17 @@ impl CallIdentity {
         ])
     }
 
-    fn id(&self, debug: bool) -> String {
+    fn id(&self, config: &Config) -> String {
         StableIdentifer {
             name: self.name.as_deref().unwrap_or(INLINE_UNIT),
 
-            file: &self.file,
-            line: self.line,
+            file:   &self.file,
+            line:   self.line,
             column: self.column,
 
-            debug,
+            debug: config.debug_sids,
         }
-        .to_sid()
+        .to_sid(config.sid_strategy)
     }
 
     pub fn new(atom: &Option<Atom>, loc: Loc) -> CallIdentity {
@@ -55,7 +55,7 @@ impl CallIdentity {
     pub fn generate(&self, config: &Config) -> ObjectLit {
         let mut props: Vec<(&str, Expr)> = Vec::new();
 
-        props.push(("sid", self.id(config.debug_sids).into()));
+        props.push(("sid", self.id(config).into()));
 
         if self.name.is_some() && config.add_names {
             props.push(("name", self.name.clone().unwrap().into()));
