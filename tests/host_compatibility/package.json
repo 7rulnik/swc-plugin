@@ -1,0 +1,20 @@
+{
+  "name": "effector-swc-host-compatibility",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test compatibility.test.mjs"
+  },
+  "devDependencies": {
+    "@loadable/component": "5.16.7",
+    "@rspack/core": "2.2.6",
+    "@swc/core": "1.16.30",
+    "@swc/plugin-loadable-components": "13.0.0",
+    "effector": "23.4.2",
+    "legacy-swc": "npm:@swc/core@1.15.30",
+    "minimum-swc": "npm:@swc/core@1.16.0",
+    "published-plugin": "npm:@effector/swc-plugin@1.0.0",
+    "react": "18.2.0",
+    "react-dom": "18.2.0"
+  }
+}
