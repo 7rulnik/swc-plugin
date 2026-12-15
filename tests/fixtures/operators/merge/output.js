@@ -1,6 +1,6 @@
 import { merge, createStore, createEvent } from "effector";
 const $store = createStore(0, {
-    sid: "2x595b6k",
+    sid: "6bmsk69r",
     name: "$store",
     loc: {
         file: "input.js",
@@ -9,7 +9,7 @@ const $store = createStore(0, {
     }
 });
 const event = createEvent({
-    sid: "3g0kdzwe",
+    sid: "dctcq6t5",
     name: "event",
     loc: {
         file: "input.js",
@@ -22,7 +22,7 @@ const merged = merge([
     event,
     $store.updates
 ], {
-    sid: "41l394fc",
+    sid: "axyai0fx",
     name: "merged",
     loc: {
         file: "input.js",
@@ -35,7 +35,7 @@ const mergedSpread = merge(...[
     event,
     $store.updates
 ], {
-    sid: "9hgg8vcf",
+    sid: "2nxyosjv",
     name: "mergedSpread",
     loc: {
         file: "input.js",

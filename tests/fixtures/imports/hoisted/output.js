@@ -1,5 +1,5 @@
 const event = createEvent({
-    sid: "9ryjvwqb",
+    sid: "6ae1ebbq",
     name: "event"
 });
 import { createEvent } from "effector";

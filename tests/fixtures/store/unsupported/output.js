@@ -4,7 +4,7 @@ import { createStore } from "effector";
 const $spreadFirstArg = createStore(...[
     0
 ], {
-    sid: "q325jpz"
+    sid: "4r653myn"
 });
 // --- two args (treat as no spread) ---
 const $spreadFirstArgs = createStore(...[
@@ -13,13 +13,13 @@ const $spreadFirstArgs = createStore(...[
         name: "name"
     }
 ], {
-    sid: "j8sm1d1"
+    sid: "cqaks7cu"
 });
 // --- second arg (skip) ---
 const $spreadSecondArg = createStore(0, {
-    sid: "7ktivjjz"
+    sid: "7gc4x89t"
 });
 // --- second two args (skip) ---
 const $spreadSecondArgs = createStore(0, {
-    sid: "63n5jhl3"
+    sid: "5r3oy5pq"
 });

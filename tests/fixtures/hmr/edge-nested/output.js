@@ -4,10 +4,10 @@ const _effector$region = _effector$createNode({
 });
 import { sample, createStore, createEvent } from "effector";
 const $count = _effector$withRegion(_effector$region, ()=>createStore(0, {
-        sid: "8iyytmbq"
+        sid: "ctbwrxlt"
     }));
 const increment = _effector$withRegion(_effector$region, ()=>createEvent({
-        sid: "djprtr5t"
+        sid: "ar0j6h4g"
     }));
 if (true) {
     _effector$withRegion(_effector$region, ()=>sample({
@@ -20,7 +20,7 @@ if (true) {
                 }
             ],
             or: {
-                sid: "7bpxss3h"
+                sid: "awh535no"
             }
         }));
 }

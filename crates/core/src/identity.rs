@@ -88,14 +88,9 @@ mod tests {
         identity.sid(&config(serde_json::json!({ "debugSids": debug })))
     }
 
-    // SIDs of the `operators/merge` fixture. Changing a SID changes the
-    // unit's identity, which breaks state that an older build serialized.
-    // ahash hashes differently on 32- and 64-bit targets, so there are two
-    // sets: the 64-bit one is what `cargo test` produces and the fixtures
-    // hold, the 32-bit one is what the published Wasm plugin produces.
-    #[cfg(target_pointer_width = "64")]
-    const MERGE_SIDS: [&str; 2] = ["2x595b6k", "3g0kdzwe"];
-    #[cfg(target_pointer_width = "32")]
+    // SIDs that the published plugin gives the units in the
+    // `operators/merge` fixture. Changing a SID changes the unit's identity,
+    // which breaks state that an older build serialized.
     const MERGE_SIDS: [&str; 2] = ["6bmsk69r", "dctcq6t5"];
 
     #[test]

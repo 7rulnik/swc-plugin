@@ -4,13 +4,13 @@ const _effector$region = _effector$createNode({
 });
 import { createStore, createEvent } from "effector";
 const $count = _effector$withRegion(_effector$region, ()=>createStore(0, {
-        sid: "8iyytmbq"
+        sid: "ctbwrxlt"
     }));
 const update = _effector$withRegion(_effector$region, ()=>createEvent({
-        sid: "262s37yl"
+        sid: "2dd6s7y6"
     }));
 const reset = _effector$withRegion(_effector$region, ()=>createEvent({
-        sid: "67l5wce4"
+        sid: "cov1u8ci"
     }));
 const $isOdd = _effector$withRegion(_effector$region, ()=>$count.map((count)=>count % 2 == 1));
 const decrement = _effector$withRegion(_effector$region, ()=>update.prepend(()=>-1));

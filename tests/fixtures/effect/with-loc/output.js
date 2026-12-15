@@ -1,7 +1,7 @@
 import { createEffect } from "effector";
 // --- valid: empty ---
 const empty = createEffect({
-    sid: "4624hnhi",
+    sid: "4fc3qfyf",
     loc: {
         file: "input.js",
         line: 3,
@@ -10,7 +10,7 @@ const empty = createEffect({
 });
 // --- valid: with name ---
 const name = createEffect("name", {
-    sid: "522356ng",
+    sid: "xyhtn0n",
     loc: {
         file: "input.js",
         line: 5,
@@ -19,7 +19,7 @@ const name = createEffect("name", {
 });
 // --- valid: handler ---
 const handler = createEffect(()=>0, {
-    sid: "9a72uc30",
+    sid: "4ymqzzve",
     loc: {
         file: "input.js",
         line: 7,
@@ -28,7 +28,7 @@ const handler = createEffect(()=>0, {
 });
 // --- valid: with name & config ---
 const nameAndConfig = createEffect("name", {
-    sid: "7c5gx1a8",
+    sid: "d39n0wtd",
     loc: {
         file: "input.js",
         line: 9,
@@ -43,7 +43,7 @@ const config = createEffect({
     name: "name",
     handler: ()=>0
 }, {
-    sid: "4eocjumk",
+    sid: "8r03a3bz",
     loc: {
         file: "input.js",
         line: 11,
@@ -54,7 +54,7 @@ const config = createEffect({
 const configured = createEffect({
     name: "name"
 }, {
-    sid: "5stbtlct",
+    sid: "7t275mgi",
     loc: {
         file: "input.js",
         line: 13,

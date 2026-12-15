@@ -5,20 +5,20 @@ import { delay } from "patronum/delay";
 import { createQuery } from "@farfetched/core";
 import { invoke } from "@withease/factories";
 const event = createEvent({
-    sid: "9j09yk4e",
+    sid: "5g3tbsgj",
     name: "event"
 });
 _effector$factory({
-    sid: "20mmd8hp",
+    sid: "2wiwacp2",
     method: "debounce",
     fn: ()=>debounce({
             source: _effector$factory({
-                sid: "4koaoy7k",
+                sid: "c8j8muel",
                 name: "source",
                 method: "invoke",
                 fn: ()=>invoke(()=>createCounter({
                             value: _effector$factory({
-                                sid: "9uz78soe",
+                                sid: "7okkf3s2",
                                 name: "value",
                                 method: "delay",
                                 fn: ()=>delay(event, 100)
@@ -27,7 +27,7 @@ _effector$factory({
             }),
             timeout: 100,
             target: _effector$factory({
-                sid: "3yo7o5ao",
+                sid: "3zdfbz9e",
                 name: "target",
                 method: "createQuery",
                 fn: ()=>createQuery({
@@ -38,15 +38,15 @@ _effector$factory({
 });
 // --- nested `not` should not receive $c as `name` ---
 const $a = createStore(true, {
-    sid: "bf91eseq",
+    sid: "43jq59l4",
     name: "$a"
 });
 const $c = _effector$factory({
-    sid: "dbujrj93",
+    sid: "3dmz7oj5",
     name: "$c",
     method: "or",
     fn: ()=>or($a, _effector$factory({
-            sid: "23222dip",
+            sid: "259rrtyx",
             method: "not",
             fn: ()=>not($a)
         }))

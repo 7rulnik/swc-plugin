@@ -5,7 +5,7 @@ import { createQuery } from "@farfetched/core";
 import { invoke } from "@withease/factories";
 import { createCounter } from "./some-file";
 const q = _effector$factory({
-    sid: "38btskc9",
+    sid: "95zcdhos",
     name: "q",
     loc: {
         file: "input.js",
@@ -18,7 +18,7 @@ const q = _effector$factory({
         })
 });
 _effector$factory({
-    sid: "cthm6l8z",
+    sid: "92l98v75",
     loc: {
         file: "input.js",
         line: 11,
@@ -32,7 +32,7 @@ _effector$factory({
         })
 });
 _effector$factory({
-    sid: "qnlr9bz",
+    sid: "6xgc1qza",
     loc: {
         file: "input.js",
         line: 17,
@@ -46,7 +46,7 @@ _effector$factory({
         })
 });
 const counter = _effector$factory({
-    sid: "5ww12wva",
+    sid: "42k5aem6",
     name: "counter",
     loc: {
         file: "input.js",
@@ -59,7 +59,7 @@ const counter = _effector$factory({
         })
 });
 const counterFn = _effector$factory({
-    sid: "ch2o03m5",
+    sid: "djbfqbiq",
     name: "counterFn",
     loc: {
         file: "input.js",

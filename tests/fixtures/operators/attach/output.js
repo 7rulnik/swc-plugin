@@ -1,6 +1,6 @@
 import { attach, createEffect } from "effector";
 const effect = createEffect({
-    sid: "7mcm09ot",
+    sid: "c8cy1lw2",
     name: "effect",
     loc: {
         file: "input.js",
@@ -14,7 +14,7 @@ const mapped = attach({
         mapParams: (_)=>_
     },
     or: {
-        sid: "drxl7ugo",
+        sid: "9pwgpzcw",
         name: "mapped",
         loc: {
             file: "input.js",
@@ -29,7 +29,7 @@ attach({
         mapParams: (_)=>_
     },
     or: {
-        sid: "20mmd8hp",
+        sid: "2wiwacp2",
         loc: {
             file: "input.js",
             line: 10,
@@ -44,7 +44,7 @@ const config = {
 const configured = attach({
     and: config,
     or: {
-        sid: "e0zti9hs",
+        sid: "6qcv7ntz",
         name: "configured",
         loc: {
             file: "input.js",
@@ -59,7 +59,7 @@ const f = ()=>attach({
             mapParams: (_)=>_
         },
         or: {
-            sid: "8ct9hww",
+            sid: "agi8e88x",
             name: "f",
             loc: {
                 file: "input.js",

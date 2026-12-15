@@ -1,6 +1,6 @@
 import { restore, createEffect, createEvent } from "effector";
 const fx = createEffect({
-    sid: "1e31hr76",
+    sid: "6hh3hz15",
     name: "fx",
     loc: {
         file: "input.js",
@@ -9,7 +9,7 @@ const fx = createEffect({
     }
 });
 const event = createEvent({
-    sid: "3g0kdzwe",
+    sid: "dctcq6t5",
     name: "event",
     loc: {
         file: "input.js",
@@ -19,7 +19,7 @@ const event = createEvent({
 });
 // --- valid ---
 const $restored = restore(fx, 0, {
-    sid: "2cjuc7jg",
+    sid: "6joo9pby",
     name: "$restored",
     loc: {
         file: "input.js",
@@ -29,7 +29,7 @@ const $restored = restore(fx, 0, {
 });
 // --- valid ---
 const $restoredEvent = restore(event, 0, {
-    sid: "9rg94jpx",
+    sid: "a2krtemd",
     name: "$restoredEvent",
     loc: {
         file: "input.js",
@@ -39,7 +39,7 @@ const $restoredEvent = restore(event, 0, {
 });
 // --- valid ---
 const $restoredConfig = restore(fx, 0, {
-    sid: "3ludf56f",
+    sid: "9ef607nh",
     name: "$restoredConfig",
     loc: {
         file: "input.js",

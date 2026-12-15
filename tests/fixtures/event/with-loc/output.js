@@ -1,7 +1,7 @@
 import { createEvent } from "effector";
 // --- valid: empty ---
 const empty = createEvent({
-    sid: "4624hnhi",
+    sid: "4fc3qfyf",
     loc: {
         file: "input.js",
         line: 3,
@@ -10,7 +10,7 @@ const empty = createEvent({
 });
 // --- valid: with name ---
 const named = createEvent("name", {
-    sid: "3tz9t0f7",
+    sid: "5jbh0z27",
     loc: {
         file: "input.js",
         line: 5,
@@ -21,7 +21,7 @@ const named = createEvent("name", {
 const configured = createEvent({
     name: "name"
 }, {
-    sid: "2i69vxt1",
+    sid: "83ne8dan",
     loc: {
         file: "input.js",
         line: 7,
@@ -30,7 +30,7 @@ const configured = createEvent({
 });
 // --- valid: member ---
 object.test = createEvent({
-    sid: "k3td4nn",
+    sid: "700p9hsp",
     loc: {
         file: "input.js",
         line: 9,

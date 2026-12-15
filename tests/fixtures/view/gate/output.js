@@ -2,7 +2,7 @@ import { createGate } from "effector-react";
 const Gate = createGate({
     and: [],
     or: {
-        sid: "b91f0f77",
+        sid: "6skcr296",
         name: "Gate"
     }
 });
@@ -11,7 +11,7 @@ const NamedGate = createGate({
         "name"
     ],
     or: {
-        sid: "1gjrk32i",
+        sid: "8f5pn8hj",
         name: "NamedGate"
     }
 });
@@ -22,7 +22,7 @@ const ConfiguredGate = createGate({
         }
     ],
     or: {
-        sid: "9k88jfo5",
+        sid: "dwjsu5jq",
         name: "ConfiguredGate"
     }
 });
@@ -34,7 +34,7 @@ const DeafultPropsGate = createGate({
         }
     ],
     or: {
-        sid: "7160dxk1",
+        sid: "dp8xfvet",
         name: "DeafultPropsGate"
     }
 });

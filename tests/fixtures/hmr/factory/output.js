@@ -6,16 +6,16 @@ import { withFactory as _effector$factory } from 'effector';
 import { createEvent, createStore, createEffect } from "effector";
 import { invoke, createFactory } from "@withease/factories";
 const correct = _effector$withRegion(_effector$region, ()=>_effector$factory({
-        sid: "2892eeus",
+        sid: "159b70oq",
         fn: ()=>createFactory(()=>{
                 const $si = createStore(0, {
-                    sid: "4pb4z0y3"
+                    sid: "da3ultvr"
                 });
                 const ei = createEvent({
-                    sid: "8h86066l"
+                    sid: "2cjpe77t"
                 });
                 const iFx = createEffect(()=>{}, {
-                    sid: "bs7fi7aq"
+                    sid: "4e44xqcg"
                 });
                 return {
                     $si,
@@ -26,13 +26,13 @@ const correct = _effector$withRegion(_effector$region, ()=>_effector$factory({
     }));
 function incorrect() {
     const $si = createStore(0, {
-        sid: "4b0txldm"
+        sid: "4yzriq4k"
     });
     const ei = createEvent({
-        sid: "7qs8axzo"
+        sid: "bun621ej"
     });
     const iFx = createEffect(()=>{}, {
-        sid: "a9h6o4rv"
+        sid: "3nu9nf8n"
     });
     return {
         $si,
@@ -41,11 +41,11 @@ function incorrect() {
     };
 }
 const arrow = ()=>createStore(0, {
-        sid: "gbyi551"
+        sid: "3gx3mmt3"
     });
 export const $$model = {
     correct: _effector$withRegion(_effector$region, ()=>_effector$factory({
-            sid: "bz30rfup",
+            sid: "9irrct5s",
             fn: ()=>invoke(correct)
         })),
     incorrect: incorrect(),

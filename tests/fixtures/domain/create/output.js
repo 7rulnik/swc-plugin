@@ -1,7 +1,7 @@
 import { createDomain } from "effector";
 // --- valid: empty ---
 const domain = createDomain({
-    sid: "8i2p4q1",
+    sid: "7faoslpt",
     name: "domain",
     loc: {
         file: "input.js",
@@ -11,7 +11,7 @@ const domain = createDomain({
 });
 // --- valid: named ---
 const domainWithName = createDomain("name", {
-    sid: "9gxo8egy",
+    sid: "cuyuf9oa",
     name: "domainWithName",
     loc: {
         file: "input.js",
@@ -23,7 +23,7 @@ const domainWithName = createDomain("name", {
 const domainWithConfig = createDomain({
     name: "name"
 }, {
-    sid: "czh7d68f",
+    sid: "2oc4i84b",
     name: "domainWithConfig",
     loc: {
         file: "input.js",
@@ -33,7 +33,7 @@ const domainWithConfig = createDomain({
 });
 // --- valid: name + confug ---
 const domainComplete = createDomain("name", {
-    sid: "892r6ein",
+    sid: "9byqqfpw",
     name: "domainComplete",
     loc: {
         file: "input.js",

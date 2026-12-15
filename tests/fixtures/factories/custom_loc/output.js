@@ -2,7 +2,7 @@ import { withFactory as _effector$factory } from 'effector';
 import { itIsALongName, Randomizing } from "c/d";
 import Defaulting, { AnotherImport } from "@/f";
 const longer = _effector$factory({
-    sid: "cun5gvhd",
+    sid: "a31uudg3",
     name: "longer",
     loc: {
         file: "input.js",
@@ -13,7 +13,7 @@ const longer = _effector$factory({
     fn: ()=>itIsALongName(0)
 });
 const arcade = _effector$factory({
-    sid: "1i2bj82v",
+    sid: "bhwtaql4",
     name: "arcade",
     loc: {
         file: "input.js",
@@ -24,7 +24,7 @@ const arcade = _effector$factory({
     fn: ()=>Defaulting({
             source: longer,
             condition: _effector$factory({
-                sid: "9lor118s",
+                sid: "557k1ykw",
                 name: "condition",
                 loc: {
                     file: "input.js",
@@ -39,7 +39,7 @@ const arcade = _effector$factory({
         })
 });
 _effector$factory({
-    sid: "cthm6l8z",
+    sid: "92l98v75",
     loc: {
         file: "input.js",
         line: 11,

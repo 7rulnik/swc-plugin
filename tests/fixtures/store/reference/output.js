@@ -1,6 +1,6 @@
 import { createStore } from "effector";
 const $value = createStore("foo", {
-    sid: "dxbjp5qx",
+    sid: "9cc1dnjd",
     name: "$value",
     loc: {
         file: "input.js",
@@ -9,7 +9,7 @@ const $value = createStore("foo", {
     }
 });
 const $withEmptyConfig = createStore("h", {
-    sid: "clrd04ze",
+    sid: "2mhpxitw",
     name: "$withEmptyConfig",
     loc: {
         file: "input.js",
@@ -19,7 +19,7 @@ const $withEmptyConfig = createStore("h", {
     and: {}
 });
 const $withInvalidConfig = createStore("h", {
-    sid: "6snzok8i",
+    sid: "aypeuhn0",
     name: "$withInvalidConfig",
     loc: {
         file: "input.js",
@@ -32,7 +32,7 @@ const config = {
     option: 0
 };
 const $withExternalConfig = createStore(null, {
-    sid: "4cik63it",
+    sid: "4zzs8ebl",
     name: "$withExternalConfig",
     loc: {
         file: "input.js",
@@ -42,7 +42,7 @@ const $withExternalConfig = createStore(null, {
     and: config
 });
 const f = (a)=>createStore(a, {
-        sid: "55b7cfsx",
+        sid: "chpcjma7",
         name: "f",
         loc: {
             file: "input.js",
@@ -51,7 +51,7 @@ const f = (a)=>createStore(a, {
         }
     });
 const { sid } = createStore(null, {
-    sid: "9zlwmxtd",
+    sid: "bv8hu42q",
     loc: {
         file: "input.js",
         line: 12,
@@ -59,7 +59,7 @@ const { sid } = createStore(null, {
     }
 });
 const { shortName } = createStore(null, {
-    sid: "5qk6y8od",
+    sid: "7pfrxbgx",
     loc: {
         file: "input.js",
         line: 13,
@@ -70,7 +70,7 @@ const { shortName } = createStore(null, {
     }
 });
 createStore(null, {
-    sid: "btvipg1t",
+    sid: "2mswfl6a",
     loc: {
         file: "input.js",
         line: 15,

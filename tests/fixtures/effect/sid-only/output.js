@@ -1,19 +1,19 @@
 import { createEffect } from "effector";
 // --- valid: empty ---
 const empty = createEffect({
-    sid: "4624hnhi"
+    sid: "4fc3qfyf"
 });
 // --- valid: with name ---
 const name = createEffect("name", {
-    sid: "522356ng"
+    sid: "xyhtn0n"
 });
 // --- valid: handler ---
 const handler = createEffect(()=>0, {
-    sid: "9a72uc30"
+    sid: "4ymqzzve"
 });
 // --- valid: with name & config ---
 const nameAndConfig = createEffect("name", {
-    sid: "7c5gx1a8",
+    sid: "d39n0wtd",
     and: {
         handler: ()=>0
     }
@@ -23,11 +23,11 @@ const config = createEffect({
     name: "name",
     handler: ()=>0
 }, {
-    sid: "4eocjumk"
+    sid: "8r03a3bz"
 });
 // --- valid: with config ---
 const configured = createEffect({
     name: "name"
 }, {
-    sid: "5stbtlct"
+    sid: "7t275mgi"
 });

@@ -4,20 +4,20 @@ const _effector$region = _effector$createNode({
 });
 import { createEvent, createStore, sample, createEffect, attach, forward } from "effector";
 const decrement = _effector$withRegion(_effector$region, ()=>createEvent({
-        sid: "4koojyr"
+        sid: "a3027g0e"
     }));
 const $count = _effector$withRegion(_effector$region, ()=>createStore(0, {
-        sid: "9srhzoiy"
+        sid: "23q3dny8"
     }));
 const fx = _effector$withRegion(_effector$region, ()=>createEffect(()=>{}, {
-        sid: "80wcg0gv"
+        sid: "1nqt2vhm"
     }));
 const attachedFx = _effector$withRegion(_effector$region, ()=>attach({
         and: {
             effect: fx
         },
         or: {
-            sid: "5tasuy4i"
+            sid: "9sp7jadz"
         }
     }));
 const $store = _effector$withRegion(_effector$region, ()=>sample({
@@ -27,7 +27,7 @@ const $store = _effector$withRegion(_effector$region, ()=>sample({
             }
         ],
         or: {
-            sid: "32ttleyt"
+            sid: "18vglawu"
         }
     }));
 _effector$withRegion(_effector$region, ()=>sample({
@@ -40,7 +40,7 @@ _effector$withRegion(_effector$region, ()=>sample({
             }
         ],
         or: {
-            sid: "1fuuxs6f"
+            sid: "89dnwdld"
         }
     }));
 _effector$withRegion(_effector$region, ()=>forward({
@@ -49,7 +49,7 @@ _effector$withRegion(_effector$region, ()=>forward({
             target: attachedFx
         },
         or: {
-            sid: "9txefa7a"
+            sid: "cw9tstve"
         }
     }));
 if (module.hot) module.hot.dispose(()=>_effector$clearNode(_effector$region));

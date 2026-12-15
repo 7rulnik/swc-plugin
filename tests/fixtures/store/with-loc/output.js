@@ -1,7 +1,7 @@
 import { createStore } from "effector";
 // --- valid: push config ---
 const $justValue = createStore(0, {
-    sid: "5kqadt3t",
+    sid: "cuatajm6",
     loc: {
         file: "input.js",
         line: 3,
@@ -10,7 +10,7 @@ const $justValue = createStore(0, {
 });
 // --- valid: merge config ---
 const $valueAndConfig = createStore(0, {
-    sid: "9qgw6w16",
+    sid: "6repsy2a",
     loc: {
         file: "input.js",
         line: 5,
@@ -30,7 +30,7 @@ const cfg = {
 };
 // --- inline ---
 const $external = createStore(0, {
-    sid: "8w56za02",
+    sid: "4ddknpur",
     loc: {
         file: "input.js",
         line: 13,
@@ -40,7 +40,7 @@ const $external = createStore(0, {
 });
 // --- spread ---
 const $spread = createStore(0, {
-    sid: "aq6rt9kx",
+    sid: "8hqx6nnp",
     loc: {
         file: "input.js",
         line: 15,
@@ -52,7 +52,7 @@ const $spread = createStore(0, {
 });
 // --- spread + member ---
 const $spreadAndMember = createStore(0, {
-    sid: "1q965tgz",
+    sid: "5805iwq",
     loc: {
         file: "input.js",
         line: 17,

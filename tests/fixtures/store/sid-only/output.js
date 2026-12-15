@@ -1,11 +1,11 @@
 import { createStore } from "effector";
 // --- valid: push config ---
 const $justValue = createStore(0, {
-    sid: "5kqadt3t"
+    sid: "cuatajm6"
 });
 // --- valid: merge config ---
 const $valueAndConfig = createStore(0, {
-    sid: "9qgw6w16",
+    sid: "6repsy2a",
     and: {
         name: "second-custom"
     }
@@ -20,19 +20,19 @@ const cfg = {
 };
 // --- inline ---
 const $external = createStore(0, {
-    sid: "8w56za02",
+    sid: "4ddknpur",
     and: cfg
 });
 // --- spread ---
 const $spread = createStore(0, {
-    sid: "aq6rt9kx",
+    sid: "8hqx6nnp",
     and: {
         ...cfg
     }
 });
 // --- spread + member ---
 const $spreadAndMember = createStore(0, {
-    sid: "1q965tgz",
+    sid: "5805iwq",
     and: {
         ...cfg,
         skipVoid: true

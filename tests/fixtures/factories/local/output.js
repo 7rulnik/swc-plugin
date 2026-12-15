@@ -4,13 +4,13 @@ import { siblingFactory } from "./sibling";
 import { notFactory } from "./not-factory";
 // --- parent ---
 _effector$factory({
-    sid: "90xnk0zi",
+    sid: "v0sogvz",
     method: "parentFactory",
     fn: ()=>parentFactory()
 });
 // --- sibling ---
 _effector$factory({
-    sid: "3k1f5zk5",
+    sid: "2jxr2t7v",
     method: "siblingFactory",
     fn: ()=>siblingFactory()
 });

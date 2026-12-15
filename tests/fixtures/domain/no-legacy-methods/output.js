@@ -1,7 +1,7 @@
 import { createDomain } from "effector";
 import { importedDomain } from "./local-file";
 const created = createDomain("created", {
-    sid: "7bhem3qi",
+    sid: "8yvcxcie",
     name: "created",
     loc: {
         file: "input.js",
@@ -36,7 +36,7 @@ createDomain({
     name: "second",
     domain: created
 }, {
-    sid: "dqqb3fz2",
+    sid: "65ahop2r",
     loc: {
         file: "input.js",
         line: 22,

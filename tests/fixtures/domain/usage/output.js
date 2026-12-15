@@ -1,7 +1,7 @@
 import { createDomain } from "effector";
 import { importedDomain } from "./local-file";
 const created = createDomain("created", {
-    sid: "7bhem3qi",
+    sid: "8yvcxcie",
     name: "created",
     loc: {
         file: "input.js",
@@ -11,7 +11,7 @@ const created = createDomain("created", {
 });
 // --- event ---
 const event = created.createEvent({
-    sid: "9xvj0z8m",
+    sid: "9z5axqax",
     name: "event",
     loc: {
         file: "input.js",
@@ -20,7 +20,7 @@ const event = created.createEvent({
     }
 });
 const eventShort = created.event({
-    sid: "1vbi0opj",
+    sid: "dg2u47sr",
     name: "eventShort",
     loc: {
         file: "input.js",
@@ -29,7 +29,7 @@ const eventShort = created.event({
     }
 });
 const eventImported = importedDomain.event("name", {
-    sid: "6yuv83yb",
+    sid: "da0k46d1",
     name: "eventImported",
     loc: {
         file: "input.js",
@@ -39,7 +39,7 @@ const eventImported = importedDomain.event("name", {
 });
 // --- effect ---
 const effect = created.createEffect(()=>0, {
-    sid: "c9o5ofaw",
+    sid: "amqr8ufi",
     name: "effect",
     loc: {
         file: "input.js",
@@ -50,7 +50,7 @@ const effect = created.createEffect(()=>0, {
 const effectShort = created.effect({
     handler: ()=>0
 }, {
-    sid: "4x9cgp9v",
+    sid: "14dt4qcv",
     name: "effectShort",
     loc: {
         file: "input.js",
@@ -59,7 +59,7 @@ const effectShort = created.effect({
     }
 });
 const effectImported = importedDomain.effect(()=>0, {
-    sid: "6j6soyvn",
+    sid: "a4qrhsqg",
     name: "effectImported",
     loc: {
         file: "input.js",
@@ -72,7 +72,7 @@ const effectImported = importedDomain.effect(()=>0, {
 });
 // --- store ---
 const store = created.createStore(0, {
-    sid: "8fbnytpo",
+    sid: "bd2ehkqn",
     name: "store",
     loc: {
         file: "input.js",
@@ -81,7 +81,7 @@ const store = created.createStore(0, {
     }
 });
 const storeShort = created.store(0, {
-    sid: "6t20xnbl",
+    sid: "bbzmtbnb",
     name: "storeShort",
     loc: {
         file: "input.js",
@@ -93,7 +93,7 @@ const storeShort = created.store(0, {
     }
 });
 const storeImported = importedDomain.store("value", {
-    sid: "3bzc7ypo",
+    sid: "8grydp4p",
     name: "storeImported",
     loc: {
         file: "input.js",
@@ -103,7 +103,7 @@ const storeImported = importedDomain.store("value", {
 });
 // --- domain ---
 const domain = created.createDomain({
-    sid: "1v960p74",
+    sid: "bjfhll8w",
     name: "domain",
     loc: {
         file: "input.js",
@@ -112,7 +112,7 @@ const domain = created.createDomain({
     }
 });
 const domainShort = created.domain("name", {
-    sid: "cacpzqd0",
+    sid: "5jkpxqkb",
     name: "domainShort",
     loc: {
         file: "input.js",
@@ -121,7 +121,7 @@ const domainShort = created.domain("name", {
     }
 });
 const domainImported = importedDomain.domain({
-    sid: "ar3q9cle",
+    sid: "7mnzw2u9",
     name: "domainImported",
     loc: {
         file: "input.js",

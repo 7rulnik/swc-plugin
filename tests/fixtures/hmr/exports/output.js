@@ -7,23 +7,23 @@ import { createEvent, createStore, createEffect } from "effector";
 import { invoke } from "@withease/factories";
 export var $var;
 export const $store = _effector$withRegion(_effector$region, ()=>createStore("", {
-        sid: "a0qxuyf0"
+        sid: "1y8iqbua"
     }));
 export let effectFx = _effector$withRegion(_effector$region, ()=>createEffect({
-        sid: "d5v00uhy"
+        sid: "7yi1iluu"
     }));
 export default _effector$withRegion(_effector$region, ()=>createEvent({
-        sid: "70k1qbs7"
+        sid: "83eyr574"
     }));
 export const $$model = _effector$withRegion(_effector$region, ()=>_effector$factory({
-        sid: "biutajoy",
+        sid: "25ioeksf",
         fn: ()=>invoke(()=>({
                     event: createEvent({
-                        sid: "c4g1bbvz"
+                        sid: "dmtn8qdi"
                     })
                 }))
     }));
 $var = _effector$withRegion(_effector$region, ()=>createStore(0, {
-        sid: "33om66sn"
+        sid: "c3itfmj"
     }));
 if (import.meta.hot || import.meta.webpackHot) (import.meta.hot || import.meta.webpackHot).dispose(()=>_effector$clearNode(_effector$region));

@@ -1,26 +1,26 @@
 import { sample, restore, createStore, createEvent } from "effector";
 function createTarget(source) {
     return restore(source(), 0, {
-        sid: "5p7z20bo"
+        sid: "4vtnw8i2"
     });
 }
 sample({
     and: [
         {
             clock: createEvent({
-                sid: "5nadt32p",
+                sid: "9n9lb6yg",
                 name: "clock"
             }),
             filter: createStore(true, {
-                sid: "c20b0ouc",
+                sid: "2uj1uz0s",
                 name: "filter"
             }),
             target: createTarget(()=>createEvent({
-                    sid: "ceiu4qu6"
+                    sid: "476imlyk"
                 }))
         }
     ],
     or: {
-        sid: "dcp0gxlu"
+        sid: "298fnn1w"
     }
 });

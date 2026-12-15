@@ -1,11 +1,11 @@
 import { createStore, createEvent, split } from "effector";
 // === split ===
 const $store = createStore([], {
-    sid: "3ngkjtvv",
+    sid: "8zzjfhqf",
     name: "$store"
 });
 const event = createEvent({
-    sid: "40n0pzc1",
+    sid: "c5wvoeqs",
     name: "event"
 });
 // --- split object ---
@@ -17,7 +17,7 @@ const splitObject = split({
         }
     ],
     or: {
-        sid: "alzldbcz"
+        sid: "6bqq5s7a"
     }
 });
 // --- split object: anonymous ---
@@ -29,7 +29,7 @@ split({
         }
     ],
     or: {
-        sid: "3k1f5zk5"
+        sid: "2jxr2t7v"
     }
 });
 // --- split with cases ---
@@ -46,7 +46,7 @@ const splitCases = split({
         }
     ],
     or: {
-        sid: "5t6bbkha"
+        sid: "7avki4cu"
     }
 });
 // --- split with cases: anonymous ---
@@ -63,7 +63,7 @@ split({
         }
     ],
     or: {
-        sid: "78127o6e"
+        sid: "3sv4hv6x"
     }
 });
 // --- split + spread args ---
@@ -78,7 +78,7 @@ const splitWithSpread = split({
         ...spread
     ],
     or: {
-        sid: "8gfvtpiq"
+        sid: "aqnqz16p"
     }
 });
 // --- split + defined config ---
@@ -96,7 +96,7 @@ const splitWithConfig = split({
         config
     ],
     or: {
-        sid: "cyw3f3jj"
+        sid: "7jk7y3a1"
     }
 });
 // --- split: factory ---
@@ -108,7 +108,7 @@ const f = ()=>split({
             }
         ],
         or: {
-            sid: "dalqx79o"
+            sid: "akclpqhy"
         }
     });
 // --- split: shadowed ---
