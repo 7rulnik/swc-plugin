@@ -1,0 +1,5 @@
+# swc-next's toolchain.
+[toolchain]
+channel = "1.100.0"
+profile = "default"
+targets = ["wasm32-unknown-unknown"]
