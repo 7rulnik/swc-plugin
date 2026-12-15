@@ -6,7 +6,7 @@ use swc_core::{
     ecma::{ast::*, atoms::Atom},
 };
 
-use super::call_identity::CallIdentity;
+use super::call_identity::{generate, identity};
 use crate::{
     Config,
     utils::{SourceMapperExt, UObject},
@@ -48,7 +48,7 @@ impl MethodTransformer<'_> {
 
     fn prepare_config(&self, node: &CallExpr, at: usize) -> Option<ExprOrSpread> {
         let loc = self.mapper.try_lookup_pos(node.span.lo)?;
-        let mut config = CallIdentity::new(self.name, loc).generate(self.config);
+        let mut config = generate(&identity(self.name, loc), self.config);
 
         if let Some(ExprOrSpread { expr, spread: None }) = node.args.get(at) {
             UObject::insert_and(&mut config, expr.clone());
@@ -88,7 +88,7 @@ impl MethodTransformer<'_> {
 
     fn transform_op_single(&self, node: &mut CallExpr) {
         let Some(loc) = self.mapper.try_lookup_pos(node.span.lo) else { return };
-        let config = CallIdentity::new(self.name, loc).generate(self.config);
+        let config = generate(&identity(self.name, loc), self.config);
 
         if let Some(ExprOrSpread { expr, spread: None }) = node.args.first() {
             let config = UObject::and_or(expr.deref().clone(), config.into());
@@ -105,7 +105,7 @@ impl MethodTransformer<'_> {
             _ => self.name,
         };
 
-        let config = CallIdentity::new(name, loc).generate(self.config);
+        let config = generate(&identity(name, loc), self.config);
 
         let and = ArrayLit {
             span:  DUMMY_SP,
