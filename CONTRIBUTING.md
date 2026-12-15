@@ -21,6 +21,8 @@ Changelog is managed with `@changesets/cli`. When making changes to the plugin c
 
 Plugin Transform is run against a set of JS code samples (located at `tests/fixtures`) directly. Run manually with `cargo test`, which also runs the unit tests in `crates/core`.
 
+The published plugin is 32-bit Wasm, where ahash produces other SIDs than in `cargo test`. To check those, run the core crate's tests as Wasm under Node's WASI: `cargo test -p effector-plugin-core --target wasm32-wasip1`.
+
 #### Integration
 
 Pre-built `wasm` file with the plugin is loaded into different _host runtimes_ (usually Next.js), and several Playwright-based end-to-end tests are run. These tests are managed manually and should be run after packing to ensure the plugin is compatible with supported host runtimes.
