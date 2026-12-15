@@ -1,5 +1,6 @@
 use std::ops::Deref;
 
+use effector_plugin_core::EffectorMethod;
 use swc_core::{
     common::{DUMMY_SP, SourceMapper},
     ecma::{ast::*, atoms::Atom},
@@ -8,7 +9,6 @@ use swc_core::{
 use super::call_identity::CallIdentity;
 use crate::{
     Config,
-    constants::EffectorMethod,
     utils::{SourceMapperExt, UObject},
 };
 
