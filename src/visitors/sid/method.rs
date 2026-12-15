@@ -1,16 +1,13 @@
 use std::ops::Deref;
 
-use effector_plugin_core::EffectorMethod;
+use effector_plugin_core::{Config, ConfigArg, EffectorMethod, SidRewrite, Slot};
 use swc_core::{
     common::{DUMMY_SP, SourceMapper},
     ecma::{ast::*, atoms::Atom},
 };
 
 use super::call_identity::{generate, identity};
-use crate::{
-    Config,
-    utils::{SourceMapperExt, UObject},
-};
+use crate::utils::{SourceMapperExt, UObject};
 
 pub(super) struct MethodTransformer<'a> {
     pub mapper: &'a dyn SourceMapper,
@@ -22,27 +19,11 @@ pub(super) struct MethodTransformer<'a> {
 
 impl MethodTransformer<'_> {
     pub fn transform(&self, node: &mut CallExpr) {
-        match self.method {
-            EffectorMethod::Store | EffectorMethod::Merge => self.transform_store(node),
-
-            EffectorMethod::Event | EffectorMethod::Effect | EffectorMethod::Domain => {
-                self.transform_event(node)
-            }
-
-            EffectorMethod::Restore => self.transform_restore(node),
-
-            EffectorMethod::Attach | EffectorMethod::Forward => {
-                self.transform_op_single(node)
-            }
-
-            EffectorMethod::Combine
-            | EffectorMethod::Sample
-            | EffectorMethod::Guard
-            | EffectorMethod::Split
-            | EffectorMethod::CreateApi
-            | EffectorMethod::Gate => self.transform_op_list(node),
-
-            _ => {}
+        match self.method.sid_rewrite() {
+            Some(SidRewrite::Config(arg)) => self.transform_config(node, arg),
+            Some(SidRewrite::AndOrFirst) => self.transform_op_single(node),
+            Some(SidRewrite::AndOrAll { named }) => self.transform_op_list(node, named),
+            None => {}
         };
     }
 
@@ -57,32 +38,13 @@ impl MethodTransformer<'_> {
         Some(Expr::Object(config).into())
     }
 
-    fn transform_store(&self, node: &mut CallExpr) {
-        let Some(config) = self.prepare_config(node, 1) else { return };
+    fn transform_config(&self, node: &mut CallExpr, arg: ConfigArg) {
+        let Some(config) = self.prepare_config(node, arg.index) else { return };
 
-        match node.args.len() {
-            0 => { /* invalid store creation */ }
-            1 => node.args.push(config),
-            _ => node.args[1] = config,
-        };
-    }
-
-    fn transform_event(&self, node: &mut CallExpr) {
-        let Some(config) = self.prepare_config(node, 1) else { return };
-
-        match node.args.len() {
-            0..=1 => node.args.push(config),
-            _ => node.args[1] = config,
-        };
-    }
-
-    fn transform_restore(&self, node: &mut CallExpr) {
-        let Some(config) = self.prepare_config(node, 2) else { return };
-
-        match node.args.len() {
-            2 => node.args.push(config),
-            3 => node.args[2] = config,
-            _ => { /* invalid restore: skip */ }
+        match arg.slot(node.args.len()) {
+            Some(Slot::Push) => node.args.push(config),
+            Some(Slot::Replace(index)) => node.args[index] = config,
+            None => { /* malformed call: skip */ }
         };
     }
 
@@ -97,13 +59,10 @@ impl MethodTransformer<'_> {
         }
     }
 
-    fn transform_op_list(&self, node: &mut CallExpr) {
+    fn transform_op_list(&self, node: &mut CallExpr, named: bool) {
         let Some(loc) = self.mapper.try_lookup_pos(node.span.lo) else { return };
 
-        let name = match self.method {
-            EffectorMethod::CreateApi | EffectorMethod::Split => &None,
-            _ => self.name,
-        };
+        let name = if named { self.name } else { &None };
 
         let config = generate(&identity(name, loc), self.config);
 
