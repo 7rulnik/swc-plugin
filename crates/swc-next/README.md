@@ -82,6 +82,13 @@ which `@swc/core` does before plugins run.
 - **No diagnostics.** The published plugin reports a call without a
   position as an error. A swc-next plugin has no way to report one, so the
   call is skipped.
+- **TypeScript.** SWC hosts strip types before plugins run; swc-next plugins
+  get them. Where it matters, this crate does what the stripped code would
+  give. `import x = require()` and `export =` are not counted as imports
+  and exports when placing the plugin's imports. HMR does not look in
+  enums and namespaces, which SWC hosts make functions. A factory in
+  `export = createQuery()` gets no name, as in `@swc/core` with a CommonJS
+  module transform; without one, it is named `exports`.
 
 Calls after the first `?.` of an optional chain are left alone, as in
 `swc_core`, where they are `OptCall`s, not `CallExpr`s.
